@@ -53,9 +53,6 @@ DMA_HandleTypeDef hdma_usart1_rx;
 	volatile uint8_t usb_cnt = 0;
 	volatile uint8_t usb_rx_ready = 0;	
 	
-	
-	
-	
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
@@ -141,7 +138,7 @@ int main(void)
     if (usb_rx_ready==1)
     {
         usb_rx_ready=0;
-        if (waitdata[0]==0xA5&&crc8(waitdata, 2)==waitdata[2])
+        if (waitdata[0]==0xA5&&crc8(waitdata,2)==waitdata[2])
         {
            angle=waitdata[1];
            ccr=500+(uint16_t)angle*2000/180;
