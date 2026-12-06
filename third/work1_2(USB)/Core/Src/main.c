@@ -50,7 +50,7 @@ DMA_HandleTypeDef hdma_usart1_rx;
 	uint8_t angle=0;
 	uint16_t ccr=0;
 	uint8_t waitdata[3];
-	volatile uint8_t usb_cnt = 0;
+	volatile uint8_t count = 0;
 	volatile uint8_t usb_rx_ready = 0;	
 	
 /* USER CODE END PV */
