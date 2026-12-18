@@ -282,7 +282,7 @@ static void MX_GPIO_Init(void)
 }
 
 /* USER CODE BEGIN 4 */
-	void HAL_CAN_RxFifo0MsgPendingCallback(CAN_HandleTypeDef *hcan) //??????
+	void HAL_CAN_RxFifo0MsgPendingCallback(CAN_HandleTypeDef *hcan)
 	{
 		while(HAL_CAN_GetRxFifoFillLevel(hcan,CAN_RX_FIFO0)>0)
 		{
